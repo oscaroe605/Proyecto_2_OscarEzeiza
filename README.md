@@ -1,0 +1,1 @@
+Mi proyecto trata sobre la creacion de una aplicacion la cual puede agregar usuarios, agregarlos a la memoria y ponerlos en una cola de impression para luego mostrarlos en pantalla si el usuario lo desea.
